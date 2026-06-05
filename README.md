@@ -1,6 +1,6 @@
 # n8n AI Automation Hub 🤖
 
-A massive, curated collection of **2000+ production-ready n8n and AI automation workflows** to supercharge your projects, businesses, and development.
+A massive, curated collection of **1000+ production-ready n8n and AI automation workflows** to supercharge your projects, businesses, and development.
 
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Developer](https://img.shields.io/badge/Developer-ShaHiMei-orange)](https://github.com/ShaHiMei)
@@ -20,7 +20,7 @@ A massive, curated collection of **2000+ production-ready n8n and AI automation 
 
 ## 🎯 About
 
-**n8n AI Automation Hub** is an open-source library featuring over 2,000 free automation templates. Whether you are looking to build advanced LLM agents, automate your CRM, or create custom ETL pipelines, this repository provides ready-to-use blueprints to accelerate your workflow creation.
+**n8n AI Automation Hub** is an open-source library featuring over 1,000 free automation templates. Whether you are looking to build advanced LLM agents, automate your CRM, or create custom ETL pipelines, this repository provides ready-to-use blueprints to accelerate your workflow creation.
 
 ### 🌟 What is n8n?
 [n8n](https://n8n.io/) is a powerful, node-based workflow automation tool. It allows you to connect various APIs, databases, and AI models seamlessly. Think of it as a highly flexible, self-hostable alternative to Zapier that gives you full control over your data.
@@ -89,7 +89,7 @@ Most AI workflows require valid API keys. Here is where you can get them:
 
 ## 📊 Repository Statistics
 
-* **Total Workflows:** 2,000+
+* **Total Workflows:** 1,000+
 * **Format:** Raw n8n JSON compatible
 * **Complexity:** Ranging from Simple (Single utility) to Complex (Multi-agent setups)
 * **Licensing:** 100% Free and Open Source under the MIT License
